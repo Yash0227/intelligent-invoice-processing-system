@@ -35,24 +35,27 @@ Models are trained using leakage-safe feature engineering.
 ---
 
 ## 📂 Project Structure
-INVOICE_PROCESSING_SYSTEM/
-│
-├── app.py
-├── requirements.txt
-│
-├── models/
-│ ├── risk_model.pkl
-│ ├── priority_model.pkl
-│ └── feature_columns.pkl
-│
-├── data/
-│ └── runtime_invoices.csv
-│
-├── src/
-│ ├── config.py
-│ ├── invoice_processor.py
-│ ├── ml/
-│ └── validation/
+INTELLIGENT-INVOICE-PROCESSING-SYSTEM/app.py
+INTELLIGENT-INVOICE-PROCESSING-SYSTEM/main.py
+INTELLIGENT-INVOICE-PROCESSING-SYSTEM/requirements.txt
+
+INTELLIGENT-INVOICE-PROCESSING-SYSTEM/models/risk_model.pkl
+INTELLIGENT-INVOICE-PROCESSING-SYSTEM/models/priority_model.pkl
+INTELLIGENT-INVOICE-PROCESSING-SYSTEM/models/feature_columns.pkl
+
+INTELLIGENT-INVOICE-PROCESSING-SYSTEM/data/runtime_invoices.csv
+INTELLIGENT-INVOICE-PROCESSING-SYSTEM/data/invoices_cleaned.csv
+
+INTELLIGENT-INVOICE-PROCESSING-SYSTEM/src/config.py
+INTELLIGENT-INVOICE-PROCESSING-SYSTEM/src/invoice_processor.py
+
+INTELLIGENT-INVOICE-PROCESSING-SYSTEM/src/ml/model_loader.py
+INTELLIGENT-INVOICE-PROCESSING-SYSTEM/src/ml/predict.py
+
+INTELLIGENT-INVOICE-PROCESSING-SYSTEM/src/validation/duplicate_check.py
+INTELLIGENT-INVOICE-PROCESSING-SYSTEM/src/validation/stamp_signature_check.py
+
+INTELLIGENT-INVOICE-PROCESSING-SYSTEM/sample_invoices/
 
 ---
 
