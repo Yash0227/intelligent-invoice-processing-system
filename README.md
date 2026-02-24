@@ -1,4 +1,4 @@
-# 📄 Intelligent Invoice Processing System (6C101)
+# 📄 Intelligent Invoice Processing System 
 
 An AI-powered end-to-end Intelligent Invoice Processing System built using Python, Machine Learning, OCR, and Streamlit.
 
